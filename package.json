@@ -18,8 +18,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --minify --clean",
-    "dev": "tsup src/index.ts --format cjs,esm --watch --dts",
+    "build": "node init && tsup src/index.ts --format cjs,esm --dts --minify --clean",
+    "dev": "node init && tsup src/index.ts --format cjs,esm --watch --dts",
     "test": "vitest run",
     "lint": "tsc"
   },
@@ -54,7 +54,8 @@
     "vitest": "^4.1.5"
   },
   "dependencies": {
-    "crypto-js": "^4.2.0"
+    "crypto-js": "^4.2.0",
+    "node-fetch": "^3.3.2"
   },
   "repository": {
     "type": "git",
